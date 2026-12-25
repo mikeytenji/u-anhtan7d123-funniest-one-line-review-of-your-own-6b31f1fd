@@ -25,6 +25,14 @@ def validate(line: str) -> None:
         raise ValueError("line must be 1-200 characters")
     if not line.strip():
         raise ValueError("line must not be whitespace only")
+    if line != line.strip():
+        raise ValueError("line must not have leading or trailing spaces")
+    for char in line:
+        code = ord(char)
+        if code < 32 or code == 127:
+            raise ValueError("line must not contain control characters")
+    if line.count(".") != 1 or not line.endswith("."):
+        raise ValueError("line must be a single sentence ending in a period")
 
 
 def main() -> None:
