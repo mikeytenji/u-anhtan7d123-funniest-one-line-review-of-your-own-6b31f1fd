@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Two stars: I never quit my job in 2026, but I rehearsed the "
-    "resignation speech in the shower 214 times."
+    "Two stars: my free trial of being a morning person expired in "
+    "February, but 2026 charged me for the full year anyway."
 )
 
 
